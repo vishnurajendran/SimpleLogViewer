@@ -4,16 +4,23 @@
 
     public class LogColorConfig
     {
+        public static readonly string SEVERITY_KEY_INFO = "INFO";
+        public static readonly string SEVERITY_KEY_WARN = "WARN";
+        public static readonly string SEVERITY_KEY_ERROR = "ERROR";
+        public static readonly string SEVERITY_KEY_EXCEPTION = "EXCEPTION";
+
+
+
         public Dictionary<string, SeverityColor> SeverityColors { get; set; } = new Dictionary<string, SeverityColor>();
 
         public static LogColorConfig Default => new LogColorConfig()
         {
             SeverityColors = new Dictionary<string, SeverityColor>
             {
-                { "INFO",      new SeverityColor { Foreground = "#000000", Background = "#FFFFFF" } }, // black on white
-                { "WARNING",   new SeverityColor { Foreground = "#FFFFFF", Background = "#B8860B" } }, // dark yellow bg
-                { "ERROR",     new SeverityColor { Foreground = "#FFFFFF", Background = "#FF0000" } }, // red bg
-                { "EXCEPTION", new SeverityColor { Foreground = "#FFFFFF", Background = "#8B0000" } }  // deep red bg
+                { SEVERITY_KEY_INFO,      new SeverityColor { Foreground = "#2fa7f7", Background = "#FFFFFF" } }, // light blue
+                { SEVERITY_KEY_WARN,        new SeverityColor { Foreground = "#fcb103", Background = "#FFFFFF" } }, // yellow
+                { SEVERITY_KEY_ERROR,     new SeverityColor { Foreground = "#fc3503", Background = "#FFFFFF" } }, // red bg
+                { SEVERITY_KEY_EXCEPTION, new SeverityColor { Foreground = "#ad2626", Background = "#FFFFFF" } }  // deep red bg
             }
         };
     }

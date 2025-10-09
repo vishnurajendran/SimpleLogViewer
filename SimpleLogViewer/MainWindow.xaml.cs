@@ -17,14 +17,17 @@ namespace SimpleLogViewer
         private FileSystemWatcher _watcher;
         private LogColorConfig _colorConfig;
 
-        private Dictionary<string, string> SeverityPatterns = new Dictionary<string, string>()
+        private Dictionary<string, string> SeverityPatternsToColorDictionary = new Dictionary<string, string>()
         {
-            {"ERROR", "ERROR"},
-            {"FATAL", "ERROR"},
-            {"WARN", "WARN"},
-            {"INFO", "INFO"},
-            {"DEBUG", "INFO"},
-            {"EXCEPTION", "EXCEPTION"},
+            {"ERROR", LogColorConfig.SEVERITY_KEY_ERROR},
+            {"FATAL", LogColorConfig.SEVERITY_KEY_ERROR},
+
+            {"WARN", LogColorConfig.SEVERITY_KEY_WARN},
+
+            {"INFO", LogColorConfig.SEVERITY_KEY_INFO},
+            {"DEBUG", LogColorConfig.SEVERITY_KEY_INFO},
+
+            {"EXCEPTION", LogColorConfig.SEVERITY_KEY_EXCEPTION},
         };
 
         private bool _refreshAfterPause;
@@ -176,7 +179,7 @@ namespace SimpleLogViewer
         private void AddLog(string line)
         {
             var severity = "INFO";
-            foreach (var pattern in SeverityPatterns)
+            foreach (var pattern in SeverityPatternsToColorDictionary)
             {
                 if (line.Contains(pattern.Key))
                 {
