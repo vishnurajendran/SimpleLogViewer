@@ -24,7 +24,7 @@
                       SelectionChanged="FilterChanged">
                 <ComboBoxItem Content="All" IsSelected="True"/>
                 <ComboBoxItem Content="INFO"/>
-                <ComboBoxItem Content="WARNING"/>
+                <ComboBoxItem Content="WARN"/>
                 <ComboBoxItem Content="ERROR"/>
                 <ComboBoxItem Content="EXCEPTION"/>
             </ComboBox>
@@ -58,7 +58,7 @@
                             <Grid>
                                 <Grid.ColumnDefinitions>
                                     <ColumnDefinition Width="200"/>   <!-- timestamp -->
-                                    <ColumnDefinition Width="40"/>    <!-- severity -->
+                                    <ColumnDefinition Width="70"/>    <!-- severity -->
                                     <ColumnDefinition Width="200"/>   <!-- context -->
                                     <ColumnDefinition Width="*"/>     <!-- message -->
                                 </Grid.ColumnDefinitions>

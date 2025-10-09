@@ -1,0 +1,20 @@
+{
+  "SeverityColors": {
+    "INFO": {
+      "Foreground": "#000000",
+      "Background": "#FFFFFF"
+    },
+    "WARNING": {
+      "Foreground": "#FFFFFF",
+      "Background": "#B8860B"
+    },
+    "ERROR": {
+      "Foreground": "#FFFFFF",
+      "Background": "#FF0000"
+    },
+    "EXCEPTION": {
+      "Foreground": "#FFFFFF",
+      "Background": "#8B0000"
+    }
+  }
+}
